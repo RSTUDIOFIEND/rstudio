@@ -17,17 +17,22 @@ summary(csdur)
 csdur %>%
   filter(sex == "f") %>%
   summarise(mean(age))
-#Mean age of female
+#Mean age of females
 
 csdur %>%
   filter(sex == "m") %>%
   summarise(mean(age))
-#Mean age of male
+#Mean age of males
 
 csdur %>%
   filter(sex == "f") %>%
   summarise(median(age))
-#Median age of female
+#Median age of females
+
+csdur %>%
+  filter(sex == "m") %>%
+  summarise(median(age))
+#Median age of males
 
 csdur %>%
   filter(condition == 'NB') %>%
@@ -123,10 +128,6 @@ csdur %>%
   summarise(mean(mean_word_duration))
 #Mean of mean_word_duration for NB in males
 
-csdur %>%
-  filter(sex == "m") %>%
-  summarise(median_age = median(age))
-#Median age of male
 #(end of summary statistics)
 
 
